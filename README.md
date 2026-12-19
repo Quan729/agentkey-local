@@ -1,10 +1,10 @@
 # AgentKey Local
 
-[简体中文](README.zh-CN.md) · [Security](SECURITY.md) · [Source and license status](PROVENANCE.md)
+[简体中文](README.zh-CN.md) · [Security](SECURITY.md) · [Source and dependencies](PROVENANCE.md) · [MIT License](LICENSE)
 
 Keep separate API credentials for each Windows project. Pick a saved alias in a desktop editor or launch a trusted program from an approved folder. The encrypted library lives in your Windows profile. No IDE, background service, browser extension or Python runtime dependency beyond the standard library is required.
 
-**Private preview.** The application helps prevent accidental credential mix-ups. It cannot protect a key from malicious code running as the same Windows user. Only run reviewed programs and scripts.
+**Security boundary.** The application helps prevent accidental credential mix-ups. It cannot protect a key from malicious code running as the same Windows user. Only run reviewed programs and scripts.
 
 ## Install
 

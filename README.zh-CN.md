@@ -1,10 +1,10 @@
 # AgentKey Local
 
-[English](README.md) · [安全边界](SECURITY.md) · [来源与许可状态](PROVENANCE.md)
+[English](README.md) · [安全边界](SECURITY.md) · [来源与依赖](PROVENANCE.md) · [MIT 开源许可证](LICENSE)
 
 为每个 Windows 项目单独保存 API 密钥。桌面窗口管理服务、别名与默认项，命令行从已授权目录启动一个可信程序。加密库保存在当前 Windows 用户的本机资料目录。程序独立运行，无需 IDE、后台服务或外部模型 SDK。
 
-**当前为私有预览版，尚未授予开源许可。** 目录识别用于降低误用风险。同一 Windows 用户下的恶意程序仍可能读取密钥。只运行已审查的脚本、解释器及依赖。
+**安全提示**　目录识别用于降低误用风险。同一 Windows 用户下的恶意程序仍可能读取密钥。只运行已审查的脚本、解释器及依赖。
 
 ## 安装
 

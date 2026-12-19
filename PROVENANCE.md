@@ -1,4 +1,4 @@
-# Source and distribution status
+# Source and dependencies
 
 This repository contains a standalone implementation, original tests, examples, setup instructions and an optional plain-text agent skill. No third-party source, SDK, model, certificate, build output or user configuration is vendored.
 
@@ -10,4 +10,4 @@ Runtime code uses the Python standard library and Windows system APIs. Python, T
 - [Gemini generateContent](https://ai.google.dev/api/generate-content)
 - [DeepSeek Chat Completions](https://api-docs.deepseek.com/api/create-chat-completion/)
 
-Private preview. No license is granted with this repository. Ownership review, license selection and any public distribution require a separate decision by the owner. Service and product names identify interoperability targets only.
+AgentKey Local is distributed under the [MIT License](LICENSE). Copyright (c) 2026 Quan729. Service and product names identify interoperability targets only.
